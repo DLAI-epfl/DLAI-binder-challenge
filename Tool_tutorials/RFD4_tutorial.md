@@ -1,4 +1,4 @@
-## Generate Scaffolds with RFD3
+## Generate Scaffolds with RFD4
 
 This step runs RFD4 on the PD-L1 example input to confirm the container, weights, and storage mounts all work.
 
