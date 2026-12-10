@@ -37,3 +37,4 @@ exit
 >for inputs: https://github.com/google-deepmind/alphafold3/blob/main/docs/input.md 
 >for outputs: https://github.com/google-deepmind/alphafold3/blob/main/docs/output.md
 
+>MC-LR from https://pubchem.ncbi.nlm.nih.gov/compound/Microcystin-lr#section=InChI
